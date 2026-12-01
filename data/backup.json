@@ -8,7 +8,7 @@
       "date": "2026-12-01",
       "category": "쇼핑",
       "payment": "체크카드(한국)",
-      "memo": "ㅜ페이",
+      "memo": "쿠페이",
       "ccPaid": false,
       "linkedAccountId": "mrq082m3mg2f",
       "isCreditCard": false
@@ -9140,6 +9140,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-01T02:33:51.097Z",
+  "exportedAt": "2026-12-01T02:34:14.870Z",
   "version": "v202607281538"
 }
