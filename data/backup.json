@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxbjdaprb09l",
+      "type": "expense",
+      "currency": "CNY",
+      "amount": 395.12,
+      "date": "2026-12-06",
+      "category": "쇼핑",
+      "payment": "체크카드(한국)",
+      "memo": "골프 항공",
+      "ccPaid": false,
+      "linkedAccountId": "mrq0aee0e0wp",
+      "isCreditCard": false
+    },
+    {
       "id": "mxbaigh2h7qr",
       "type": "expense",
       "currency": "CNY",
@@ -8944,7 +8957,7 @@
       "bank": "초상은행",
       "name": "급여 생활비",
       "currency": "CNY",
-      "balance": 57101.77,
+      "balance": 56706.65,
       "number": "2273",
       "adjustments": [
         {
@@ -9428,7 +9441,7 @@
     "usd": 1319,
     "cny": 197,
     "usdcny": 6.6859,
-    "updatedAt": "2026. 12. 6. 오전 11:21:12 (자동)"
+    "updatedAt": "2026. 12. 6. 오후 3:44:24 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -9472,6 +9485,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-06T07:44:24.082Z",
+  "exportedAt": "2026-12-06T07:44:51.258Z",
   "version": "v202607281538"
 }
