@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxftsteedn5f",
+      "type": "expense",
+      "currency": "CNY",
+      "amount": 4500,
+      "date": "2026-12-09",
+      "category": "업무",
+      "payment": "체크카드(한국)",
+      "memo": "복건 여행 ",
+      "ccPaid": false,
+      "linkedAccountId": "mrq0aee0e0wp",
+      "isCreditCard": false
+    },
+    {
       "id": "mxfsflxaw4qb",
       "type": "expense",
       "currency": "CNY",
@@ -9074,7 +9087,7 @@
       "bank": "초상은행",
       "name": "급여 생활비",
       "currency": "CNY",
-      "balance": 49918.56,
+      "balance": 45418.56,
       "number": "2273",
       "adjustments": [
         {
@@ -9602,6 +9615,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-09T07:47:28.212Z",
+  "exportedAt": "2026-12-10T05:03:56.538Z",
   "version": "v202607281538"
 }
