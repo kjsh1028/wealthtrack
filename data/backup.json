@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxllcverbgzb",
+      "type": "expense",
+      "currency": "CNY",
+      "amount": 83.3,
+      "date": "2026-12-13",
+      "category": "교통",
+      "payment": "체크카드(한국)",
+      "memo": "보스코",
+      "ccPaid": false,
+      "linkedAccountId": "mrq0aee0e0wp",
+      "isCreditCard": false
+    },
+    {
       "id": "mxldw9i0zlpu",
       "type": "expense",
       "currency": "CNY",
@@ -9243,7 +9256,7 @@
       "bank": "초상은행",
       "name": "급여 생활비",
       "currency": "CNY",
-      "balance": 41296.66,
+      "balance": 41213.36,
       "number": "2273",
       "adjustments": [
         {
@@ -9727,7 +9740,7 @@
     "usd": 1326,
     "cny": 198,
     "usdcny": 6.6956,
-    "updatedAt": "2026. 12. 13. 오후 1:09:07 (자동)"
+    "updatedAt": "2026. 12. 13. 오후 4:37:56 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -9771,6 +9784,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-13T08:37:53.601Z",
+  "exportedAt": "2026-12-13T08:38:12.413Z",
   "version": "v202607281538"
 }
