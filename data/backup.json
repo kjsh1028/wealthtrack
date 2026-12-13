@@ -1,6 +1,18 @@
 {
   "ledger": [
     {
+      "id": "mxlxi7pvc43k",
+      "type": "expense",
+      "currency": "KRW",
+      "amount": 44195,
+      "date": "2026-12-13",
+      "category": "잔액조정",
+      "payment": "신한은행(급여 생활비)",
+      "memo": "잔액불일치 조정 (조정 전: ₩91,532,090 → ₩91,487,895)",
+      "isAdjustment": true,
+      "ccPaid": false
+    },
+    {
       "id": "mxlxhqnlhyob",
       "type": "expense",
       "currency": "KRW",
@@ -9122,7 +9134,7 @@
       "bank": "신한은행",
       "name": "급여 생활비",
       "currency": "KRW",
-      "balance": 91532090,
+      "balance": 91487895,
       "number": "7321",
       "adjustments": [
         {
@@ -9300,6 +9312,14 @@
           "newBalance": 91479756,
           "diff": -278317,
           "id": "mx433tv5g3c0"
+        },
+        {
+          "date": "2026-12-13",
+          "reason": "잔액불일치 조정",
+          "oldBalance": 91532090,
+          "newBalance": 91487895,
+          "diff": -44195,
+          "id": "mxlxi7pvcdk5"
         }
       ]
     },
@@ -9836,6 +9856,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-13T14:17:54.924Z",
+  "exportedAt": "2026-12-13T14:18:17.037Z",
   "version": "v202607281538"
 }
