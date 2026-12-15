@@ -1,6 +1,18 @@
 {
   "ledger": [
     {
+      "id": "mxoi9lfepwaa",
+      "type": "expense",
+      "currency": "CNY",
+      "amount": 703.3099999999977,
+      "date": "2026-12-15",
+      "category": "잔액조정",
+      "payment": "초상은행(급여 생활비)",
+      "memo": "잔액불일치 조정 (조정 전: ¥84,385.55 → ¥83,682.24)",
+      "isAdjustment": true,
+      "ccPaid": false
+    },
+    {
       "id": "mxoi7e5schiv",
       "type": "income",
       "currency": "CNY",
@@ -9458,7 +9470,7 @@
       "bank": "초상은행",
       "name": "급여 생활비",
       "currency": "CNY",
-      "balance": 84385.55,
+      "balance": 83682.24,
       "number": "2273",
       "adjustments": [
         {
@@ -9532,6 +9544,14 @@
           "newBalance": 58066.08,
           "diff": -28,
           "id": "mx3bkq2gtme3"
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "잔액불일치 조정",
+          "oldBalance": 84385.55,
+          "newBalance": 83682.24,
+          "diff": -703.3099999999977,
+          "id": "mxoi9lfeha6a"
         }
       ]
     },
@@ -9986,6 +10006,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-15T09:33:16.459Z",
+  "exportedAt": "2026-12-15T09:34:59.190Z",
   "version": "v202607281538"
 }
