@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxpe4h7rnq6y",
+      "type": "expense",
+      "currency": "KRW",
+      "amount": 11100,
+      "date": "2026-12-16",
+      "category": "업무",
+      "payment": "체크카드(한국)",
+      "memo": "애플",
+      "ccPaid": false,
+      "linkedAccountId": "mrq082m3mg2f",
+      "isCreditCard": false
+    },
+    {
       "id": "mxopcwkaroos",
       "type": "expense",
       "currency": "KRW",
@@ -9314,7 +9327,7 @@
       "bank": "신한은행",
       "name": "급여 생활비",
       "currency": "KRW",
-      "balance": 100355742,
+      "balance": 100344642,
       "number": "7321",
       "adjustments": [
         {
@@ -10005,10 +10018,10 @@
   ],
   "fixedStatus": {},
   "rates": {
-    "usd": 1325,
-    "cny": 198,
-    "usdcny": 6.7017,
-    "updatedAt": "2026. 12. 15. 오후 8:51:54 (자동)"
+    "usd": 1341,
+    "cny": 200,
+    "usdcny": 6.7073,
+    "updatedAt": "2026. 12. 16. 오전 8:26:36 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -10052,6 +10065,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-16T00:26:36.104Z",
+  "exportedAt": "2026-12-16T00:26:48.160Z",
   "version": "v202607281538"
 }
