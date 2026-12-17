@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxqxi3jh8gqo",
+      "type": "expense",
+      "currency": "KRW",
+      "amount": 246400,
+      "date": "2026-12-17",
+      "category": "숙박",
+      "payment": "체크카드(한국)",
+      "memo": "레미안 관리비",
+      "ccPaid": false,
+      "linkedAccountId": "mrq082m3mg2f",
+      "isCreditCard": false
+    },
+    {
       "id": "mxq7slofagaj",
       "type": "expense",
       "currency": "CNY",
@@ -9405,7 +9418,7 @@
       "bank": "신한은행",
       "name": "급여 생활비",
       "currency": "KRW",
-      "balance": 100344642,
+      "balance": 100098242,
       "number": "7321",
       "adjustments": [
         {
@@ -10143,6 +10156,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-17T02:16:42.213Z",
+  "exportedAt": "2026-12-17T02:17:02.504Z",
   "version": "v202607281538"
 }
