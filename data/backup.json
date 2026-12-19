@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxtydav8ja8l",
+      "type": "expense",
+      "currency": "CNY",
+      "amount": 30,
+      "date": "2026-12-19",
+      "category": "식비",
+      "payment": "체크카드(한국)",
+      "memo": "커피",
+      "ccPaid": false,
+      "linkedAccountId": "mrq0aee0e0wp",
+      "isCreditCard": false
+    },
+    {
       "id": "mxtubttnfpqu",
       "type": "expense",
       "currency": "CNY",
@@ -9711,7 +9724,7 @@
       "bank": "초상은행",
       "name": "급여 생활비",
       "currency": "CNY",
-      "balance": 81186.14,
+      "balance": 81156.14,
       "number": "2273",
       "adjustments": [
         {
@@ -10203,7 +10216,7 @@
     "usd": 1344,
     "cny": 200,
     "usdcny": 6.7103,
-    "updatedAt": "2026. 12. 19. 오전 11:11:20 (자동)"
+    "updatedAt": "2026. 12. 19. 오후 1:04:26 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -10247,6 +10260,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-19T05:04:23.791Z",
+  "exportedAt": "2026-12-19T05:04:36.862Z",
   "version": "v202607281538"
 }
