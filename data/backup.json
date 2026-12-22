@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxyeec2e9sx0",
+      "type": "expense",
+      "currency": "CNY",
+      "amount": 98,
+      "date": "2026-12-22",
+      "category": "의료",
+      "payment": "체크카드(한국)",
+      "memo": "온천",
+      "ccPaid": false,
+      "linkedAccountId": "mrq0aee0e0wp",
+      "isCreditCard": false
+    },
+    {
       "id": "mxyapaiui4m9",
       "type": "expense",
       "currency": "CNY",
@@ -9919,7 +9932,7 @@
       "bank": "초상은행",
       "name": "급여 생활비",
       "currency": "CNY",
-      "balance": 79132.84,
+      "balance": 79034.84,
       "number": "2273",
       "adjustments": [
         {
@@ -10411,7 +10424,7 @@
     "usd": 1333,
     "cny": 199,
     "usdcny": 6.712,
-    "updatedAt": "2026. 12. 22. 오후 2:00:47 (자동)"
+    "updatedAt": "2026. 12. 22. 오후 2:17:32 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -10455,6 +10468,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-22T06:17:30.724Z",
+  "exportedAt": "2026-12-22T07:44:23.729Z",
   "version": "v202607281538"
 }
