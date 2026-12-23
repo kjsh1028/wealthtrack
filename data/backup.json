@@ -10447,10 +10447,10 @@
   ],
   "fixedStatus": {},
   "rates": {
-    "usd": 1333,
+    "usd": 1338,
     "cny": 199,
-    "usdcny": 6.712,
-    "updatedAt": "2026. 12. 22. 오후 8:17:23 (자동)"
+    "usdcny": 6.7124,
+    "updatedAt": "2026. 12. 23. 오후 5:27:11 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -10494,6 +10494,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-22T12:17:49.372Z",
+  "exportedAt": "2026-12-23T08:27:11.948Z",
   "version": "v202607281538"
 }
