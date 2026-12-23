@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "mxzzm45us274",
+      "type": "expense",
+      "currency": "KRW",
+      "amount": 204530,
+      "date": "2026-12-23",
+      "category": "식비",
+      "payment": "체크카드(한국)",
+      "memo": "이마트",
+      "ccPaid": false,
+      "linkedAccountId": "mrq082m3mg2f",
+      "isCreditCard": false
+    },
+    {
       "id": "mxzxo2tiwrux",
       "type": "expense",
       "currency": "KRW",
@@ -9795,7 +9808,7 @@
       "bank": "신한은행",
       "name": "급여 생활비",
       "currency": "KRW",
-      "balance": 100072442,
+      "balance": 99867912,
       "number": "7321",
       "adjustments": [
         {
@@ -10533,6 +10546,6 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-23T10:25:53.604Z",
+  "exportedAt": "2026-12-23T10:26:04.753Z",
   "version": "v202607281538"
 }
