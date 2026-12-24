@@ -10624,6 +10624,10 @@
       "exchange": "업비트"
     }
   ],
-  "exportedAt": "2026-12-24T10:57:55.429Z",
-  "version": "v202607281538"
+  "taxDone": [],
+  "exportedAt": "2026-12-24T13:06:05.825Z",
+  "version": "v202612242230",
+  "syncLog": [
+    "my1krtdtb0el"
+  ]
 }
