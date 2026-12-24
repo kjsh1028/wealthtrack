@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "my1maft01h06",
+      "type": "expense",
+      "currency": "KRW",
+      "amount": 400000,
+      "date": "2026-12-24",
+      "category": "쇼핑",
+      "payment": "체크카드(한국)",
+      "memo": "시아루 다이슨",
+      "ccPaid": false,
+      "linkedAccountId": "mrq082m3mg2f",
+      "isCreditCard": false
+    },
+    {
       "id": "my1g6x49p5r6",
       "type": "expense",
       "currency": "KRW",
@@ -9861,7 +9874,7 @@
       "bank": "신한은행",
       "name": "급여 생활비",
       "currency": "KRW",
-      "balance": 99714182,
+      "balance": 99314182,
       "number": "7321",
       "adjustments": [
         {
@@ -10555,7 +10568,7 @@
     "usd": 1338,
     "cny": 199,
     "usdcny": 6.7114,
-    "updatedAt": "2026. 12. 24. 오후 10:09:47 (자동)"
+    "updatedAt": "2026. 12. 24. 오후 10:48:10 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -10602,10 +10615,11 @@
   "taxDone": [
     "taxfix20261224a"
   ],
-  "exportedAt": "2026-12-24T13:09:54.681Z",
+  "exportedAt": "2026-12-24T13:48:38.717Z",
   "version": "v202612242230",
   "syncLog": [
     "my1krtdtb0el",
-    "my1kwpyx575p"
+    "my1kwpyx575p",
+    "my1maj7hcf9f"
   ]
 }
