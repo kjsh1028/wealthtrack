@@ -9245,18 +9245,6 @@
       "isCreditCard": false
     },
     {
-      "id": "mrzm2ygk8kvl",
-      "type": "income",
-      "currency": "KRW",
-      "amount": 27000,
-      "date": "2026-07-25",
-      "category": "잔액조정",
-      "payment": "신한은행(급여 생활비)",
-      "memo": "잔액불일치 조정 (조정 전: ₩309,016,472 → ₩309,043,472)",
-      "isAdjustment": true,
-      "ccPaid": false
-    },
-    {
       "id": "mrzm0gp1e61y",
       "type": "income",
       "currency": "KRW",
@@ -9273,7 +9261,7 @@
       "id": "mrzlz94ekmna",
       "type": "expense",
       "currency": "KRW",
-      "amount": 730110,
+      "amount": 703110,
       "date": "2026-07-25",
       "category": "공과금",
       "payment": "체크카드(한국)",
@@ -10580,7 +10568,7 @@
     "usd": 1338,
     "cny": 199,
     "usdcny": 6.7114,
-    "updatedAt": "2026. 12. 24. 오후 7:57:38 (자동)"
+    "updatedAt": "2026. 12. 24. 오후 10:09:47 (자동)"
   },
   "budget": 10000000,
   "assetSnapshots": [],
@@ -10624,10 +10612,13 @@
       "exchange": "업비트"
     }
   ],
-  "taxDone": [],
-  "exportedAt": "2026-12-24T13:06:05.825Z",
+  "taxDone": [
+    "taxfix20261224a"
+  ],
+  "exportedAt": "2026-12-24T13:09:54.681Z",
   "version": "v202612242230",
   "syncLog": [
-    "my1krtdtb0el"
+    "my1krtdtb0el",
+    "my1kwpyx575p"
   ]
 }
