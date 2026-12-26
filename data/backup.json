@@ -1,6 +1,19 @@
 {
   "ledger": [
     {
+      "id": "my4agf83f8xe",
+      "type": "expense",
+      "currency": "KRW",
+      "amount": 4000,
+      "date": "2026-12-26",
+      "category": "업무",
+      "payment": "체크카드(한국)",
+      "memo": "공부 커피",
+      "ccPaid": false,
+      "linkedAccountId": "mrq082m3mg2f",
+      "isCreditCard": false
+    },
+    {
       "id": "my47ujbl7l4t",
       "type": "expense",
       "currency": "KRW",
@@ -10004,7 +10017,7 @@
       "bank": "신한은행",
       "name": "급여 생활비",
       "currency": "KRW",
-      "balance": 98988282,
+      "balance": 98984282,
       "number": "7321",
       "adjustments": [
         {
@@ -10745,7 +10758,7 @@
   "taxDone": [
     "taxfix20261224a"
   ],
-  "exportedAt": "2026-12-26T09:27:40.306Z",
+  "exportedAt": "2026-12-26T10:40:40.264Z",
   "version": "v202612242230",
   "syncLog": [
     "my1krtdtb0el",
@@ -10761,6 +10774,7 @@
     "my2wahjkh2dd",
     "my3r0mfymtg0",
     "my3rc8m7ravr",
-    "my47umfmog17"
+    "my47umfmog17",
+    "my4agi14acbr"
   ]
 }
